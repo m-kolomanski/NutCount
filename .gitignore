@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-react/
+build/
+out/
+coverage/
+test-results/
+playwright-report/
+
+# User data must never be committed: this repository is public
+src/userdata/
+*.db
+*.db-*
+
+.env
+.env.*
+secrets/
+.claude/settings.local.json
